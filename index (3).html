@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play Ed · Edgar Steuerwald</title>
+<meta name="claude:search" content="Chess page where visitors play against a Stockfish engine limited to a 2100 rating, on a cream and gold board in an executive navy style, with color choice, take back, flip, resign, a move list and joking commentary.">
+<meta name="description" content="Play chess against an engine set to Edgar Steuerwald's rating: 2100.">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../vendor/cm-chessboard/assets/chessboard.css">
+<link rel="stylesheet" href="../vendor/cm-chessboard/assets/extensions/markers/markers.css">
+<link rel="stylesheet" href="../vendor/cm-chessboard/assets/extensions/promotion-dialog/promotion-dialog.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/play.css">
+</head>
+<body>
+<a class="skip" href="#game">Skip to the board</a>
+
+<header class="topbar">
+  <div class="wrap topnav">
+    <a class="name" href="../">Edgar Steuerwald</a>
+    <nav class="links" aria-label="Main">
+      <a href="../">Home</a>
+      <a href="../about/">About</a>
+      <a href="../experience/">Experience</a>
+      <a href="../construction/">Construction</a>
+      <a href="../life/">Life</a>
+      <a href="../play/" aria-current="page">Play Ed</a>
+      <a href="../contact/">Contact</a>
+    </nav>
+  </div>
+  <div class="wrap playhead">
+    <p class="kicker on-navy">Rated 2100</p>
+    <h1>Play Ed.</h1>
+    <p>The engine on this page is set to my chess rating: 2100. Same strength as me, minus the three kids asking for snacks mid-game.</p>
+  </div>
+</header>
+
+<main id="game">
+  <div class="wrap game">
+    <div>
+      <div class="boardwrap"><div id="board" aria-label="Chessboard"></div></div>
+      <p class="hint">Click or drag a piece to move.</p>
+    </div>
+
+    <aside class="panel" aria-label="Game controls">
+      <div>
+        <p class="kicker">You play</p>
+        <div class="seg" role="group" aria-label="Choose your color">
+          <button type="button" data-color="w" aria-pressed="true">White</button>
+          <button type="button" data-color="b" aria-pressed="false">Black</button>
+          <button type="button" data-color="random" aria-pressed="false">Random</button>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn navy" id="new">New game</button>
+        <button class="btn line" id="undo">Take back</button>
+        <button class="btn line" id="flip">Flip board</button>
+        <button class="btn line" id="resign">Resign</button>
+      </div>
+
+      <div class="box">
+        <p class="kicker">Status</p>
+        <div class="status" id="status" aria-live="polite">Loading the engine<span class="dots"></span></div>
+      </div>
+
+      <div class="box">
+        <p class="kicker">Ed says</p>
+        <p class="says" id="says" aria-live="polite">Hang on, setting up the pieces.</p>
+      </div>
+
+      <div class="box">
+        <p class="kicker">Moves</p>
+        <ol class="moves" id="moves"><li class="empty">No moves yet.</li></ol>
+      </div>
+
+      <p class="fineprint">The engine is <a href="https://stockfishchess.org/">Stockfish</a>, running right in your browser and held to 2100 with its own strength limiter. It's free software under the <a href="../vendor/stockfish/Copying.txt">GPL-3.0</a>; source at <a href="https://github.com/nmrugg/stockfish.js">stockfish.js</a>. Board by <a href="https://github.com/shaack/cm-chessboard">cm-chessboard</a>, rules by <a href="https://github.com/jhlywa/chess.js">chess.js</a>.</p>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer" style="margin-top:96px">
+  <div class="wrap">
+    <span>© <span class="year">2026</span> Edgar Steuerwald · Sunrise, Florida</span>
+    <span class="joke">This website was vibe coded, yes.</span>
+  </div>
+</footer>
+
+<script type="module" src="../assets/js/play.js"></script>
+</body>
+</html>
